@@ -13,7 +13,7 @@ Our platform aims to simplify healthcare management by providing appointment boo
 
 The AI-Powered Healthcare & Smart Patient Assistance System is a web-based application that helps patients manage their healthcare information and interact with doctors more efficiently.
 
-The system integrates Artificial Intelligence to help users understand medical reports, explain medical terminology, provide general healthcare information, and prepare for doctor appointments.
+The application integrates Artificial Intelligence to help users understand medical reports, explain medical terminology, provide general healthcare information, and prepare for doctor appointments.
 
 **Important:** The AI assistant is designed only for informational and assistance purposes. It does not independently diagnose diseases or prescribe medication.
 
